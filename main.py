@@ -41,7 +41,7 @@ STEP = 12
 
 
 class Ember:
-    """Brake-ember variant: brake 3.5, trail gap one, hold 37h."""
+    """Brake-ember: 3.5 percent brake, one percent gap, 37h hold."""
 
     def __init__(self):
         self.closes = {}
